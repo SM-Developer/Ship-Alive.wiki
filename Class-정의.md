@@ -1,3 +1,4 @@
+```
 class ship extend Object{
     //item
     enum ACTIVETYPE
@@ -52,3 +53,4 @@ class Box extend Object {
     enum ACTIVETYPE { 없음, 무적, 은신, 능력치상승, 강력한한방, 꽝 }
     ACTIVETYPE type;
 }
+```
